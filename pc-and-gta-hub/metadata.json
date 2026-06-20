@@ -1,0 +1,6 @@
+{
+  "name": "PC and GTA Hub",
+  "description": "PC shortcuts and GTA cheat codes central.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
